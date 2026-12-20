@@ -11,7 +11,7 @@ The project also includes cleaned historical data storage in SQLite and local wo
 ## Latest Data Refresh
 
 - Latest dataset snapshot: `2026-09-23`
-- README generated at: `2026-12-13T10:00:02`
+- README generated at: `2026-12-20T01:57:05`
 - Total cleaned listings: `4,972`
 - Median nightly listing price: `€200`
 - Price unit: `EUR per night`
